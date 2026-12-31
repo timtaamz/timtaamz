@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="TIMTAAMZ — Build. Break. Explore.">
+<rect width="1200" height="340" fill="#191a16"/>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#34332b" stroke-width=".6"/></pattern>
+<rect width="1200" height="340" fill="url(#grid)" opacity=".35"/>
+<path d="M32 26h80M32 26v34M1168 26h-80M1168 26v34M32 314h80M32 314v-34M1168 314h-80M1168 314v-34" fill="none" stroke="#bfa26b" stroke-width="2"/>
+<text x="60" y="75" fill="#bfa26b" font-size="20" font-family="monospace" letter-spacing="4">INDEPENDENT DIGITAL LAB / EST. 2027</text>
+<text x="54" y="215" fill="#eee9d5" font-size="132" font-weight="900" font-family="monospace" letter-spacing="-7">TIMTAAMZ</text>
+<rect x="62" y="237" width="1076" height="2" fill="#bfa26b"/>
+<text x="60" y="285" fill="#bfa26b" font-size="27" font-family="monospace" letter-spacing="5">BUILD. BREAK. EXPLORE.</text>
+<text x="1138" y="285" text-anchor="end" fill="#a8a38f" font-size="16" font-family="monospace">[ OPEN SOURCE ]</text></svg>
