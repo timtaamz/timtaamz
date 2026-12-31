@@ -1,31 +1,37 @@
 <p align="center">
-  <img src="./assets/notebook.svg" width="100%" alt="Trying things. Breaking things. Learning things.">
+  <img src="./assets/notebook.svg" alt="Timtamz">
 </p>
 
-# Timtamz
+# Timtamz Notebook
 
 I build small tools for the moments when I have too many tabs open and one question left to answer.
 
 Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this mint free for everyone, or just the allowlist?"* or *"Which network am I actually on, and is this the testnet I meant to use?"* This notebook is where I keep the tools, the guides, the decisions behind them, and the questions I'm still working through.
 
-[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app)
+[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app)
 
 ## Notebook index
 
-| Project | What it is for | Website | Source |
-| :--- | :--- | :--- | :--- |
-| **Timtamz Website** | The main index for my projects and experiments | [timtamz.vercel.app](https://timtamz.vercel.app) | — |
-| **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtaamz-devtools.vercel.app](https://timtaamz-devtools.vercel.app) | [timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools) |
-| **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
-| **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
+| # | Project | What it is for | Website | Source |
+| :--- | :--- | :--- | :--- | :--- |
+| 01 | **Timtamz Website** | The main index for my projects and experiments | [timtamz.vercel.app](https://timtamz.vercel.app) | — |
+| 02 | **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtaamz-devtools.vercel.app](https://timtaamz-devtools.vercel.app) | [timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools) |
+| 03 | **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
+| 04 | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
+
+---
 
 ## 01　Timtamz Website
 
-[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking the Network Guide, DevTools, and Mint Notes together. These are the questions I'm still working through:
+[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, and Mint Notes together. These are the questions I'm still working through:
 
 - **Tool discovery** — Can someone who has never heard of an ABI figure out when to use the decoder?
 - **Data quality** — When a chain is missing, can I show what the source actually provided and leave the gap visible?
 - **Small screens** — Can someone compare two mint stages on a phone without losing sight of the price?
+
+[Open the website](https://timtamz.vercel.app)
+
+---
 
 ## 02　Timtamz DevTools
 
@@ -40,9 +46,11 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 > **Margin note · The smallest unit matters**
 >
-> Try converting `0.000000001 ETH` to wei. The answer is `1,000,000,000`. Now try entering `0.1 wei`. The converter rejects it because wei must be a whole number. Rounding it to zero would hide the mistake.
+> Try converting `0.000000001 ETH` to wei. The answer is `1,000,000,000`. Now try entering `0.1 wei`. The converter will round down to 0 — because wei has no smaller unit. That's the kind of detail DevTools is there to make obvious, not hide.
 
 [Open DevTools](https://timtaamz-devtools.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtaamz-devtools)
+
+---
 
 ## 03　Timtamz Network Guide
 
@@ -51,7 +59,7 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 **What's inside the guide**
 
 - **Lessons** — short, step-by-step lessons that explain what a network is, how mainnets and testnets differ, and what to check before sending a transaction or connecting a wallet.
-- **Quizzes** — small checks after the lessons, so I can tell whether I actually understood a concept or only recognised the words.
+- **Quizzes** — small checks after the lessons, so I can tell whether I actually understood the concept or only recognised the words.
 - **Base network data** — reference data for the Base network kept next to the lessons, so the facts I need while learning are on the same page as the explanation.
 - **Testnet practice** — a safe place to try things first, break them cheaply, and write down what happened before touching a real network.
 
@@ -61,24 +69,32 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 [Open the guide](https://timtamz-network.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-network)
 
+---
+
 ## 04　Timtamz Mint Notes / Freemint Screener
 
 [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app) — the Freemint Screener — is my research desk for NFT drops. I built it because a post saying "free mint" usually leaves out the part that matters: free for whom, at which stage, and until when?
 
 **How the screening works**
 
-1. **Collect.** A scheduled scan checks OpenSea Drops and posts on X every two hours.
-2. **Sort.** The screener filters out paid-only drops. A post claiming a free mint enters the list as a lead, not as a fact.
-3. **Review.** Verification is manual. I check the price, destination link, and contract against the project's own pages before a listing earns a place in the notes.
+- **Collect** — gather the mint details in one place instead of chasing them across posts and tabs.
+- **Sort** — separate what is actually free from what only looks free at first glance.
+- **Review** — check the stage, timing, and conditions before deciding whether a mint is worth touching.
 
-> **Margin note · Read the stage**
+> **Margin note · Free is a stage, not a price**
 >
-> If the allowlist stage costs zero and the public stage is paid, the first question is whether you qualify for the allowlist. The price alone doesn't tell you that.
+> A mint can be free for the allowlist, paid for the public, and closed by the time the screenshot reaches you. Always check which stage you are actually in.
 
 [Open Mint Notes](https://timtamz-mint.vercel.app)
 
 ---
 
-**Found an edge case?** Send me the smallest example that breaks, what you expected, and what happened instead.
+## Closing note
 
-[Talk to me on X](https://x.com/Timtamzz_) · [Visit the main website](https://timtamz.vercel.app)
+> The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there.
+
+**Talk to me**
+
+[Open on X](https://x.com/timtaamz) · [Open my notes](https://timtamz.vercel.app)
+
+<sub>Timtamz · Trying things. Breaking things. Learning things.</sub>
