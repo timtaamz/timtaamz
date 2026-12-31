@@ -1,12 +1,14 @@
 <div align="center">
 
-![TIMTAAMZ — Build. Break. Explore.](./assets/banner.svg)
+![Timtaamz — Trying things. Breaking things. Learning things.](./assets/90d45ab2-9c1b-44c4-9831-3ea9756554ed.png)
+
+![Trying things. Breaking things. Learning things.](./assets/hero-animation.svg)
 
 ### Free tools. Real experiments. Open exploration.
 
 An independent digital lab for **Web3**, **AI tooling**, **developer utilities**, and curious minds.
 
-[Website](https://timtamz.vercel.app/) · [Free Mint Screener](https://timtamz-mint.vercel.app/) · [X / Twitter](https://x.com/Timtamzz_) · [GitHub](https://github.com/timtaamz)
+[Website](https://timtamz.vercel.app/) · [Timtaamz DevTools](https://timtaamz-devtools.vercel.app/) · [Free Mint Screener](https://timtamz-mint.vercel.app/) · [X / Twitter](https://x.com/Timtamzz_) · [GitHub](https://github.com/timtaamz)
 
 </div>
 
@@ -27,11 +29,11 @@ I build, experiment, and share tools that make complicated workflows easier to e
 
 | Project | What it does | Availability |
 | :-- | :-- | :-- |
-| [Timtaamz DevTools](https://github.com/timtaamz/timtaamz-devtools) | Browser-first utilities for developers and Web3 explorers | In development |
+| [Timtaamz DevTools](https://timtaamz-devtools.vercel.app/) | Browser-first utilities for developers and Web3 explorers | Live |
 | [Timtaamz Website](https://timtamz.vercel.app/) | The home for experiments, projects and ideas | Website |
 | [Free Mint Screener](https://timtamz-mint.vercel.app/) | A discovery interface for free-mint research | Website |
 
-The DevTools project is developed in its own repository. Its functionality is not considered released until its pull request and checks are reviewed.
+The DevTools project is developed in its own repository: [timtaamz/timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools).
 
 ### 03 / FOCUS
 
@@ -50,6 +52,6 @@ The DevTools project is developed in its own repository. Its functionality is no
 
 **STAY CURIOUS. KEEP BUILDING.**
 
-<sub>© TIMTAAMZ · Independent Digital Lab</sub>
+<sub>© Timtaamz · Independent Digital Lab</sub>
 
 </div>
