@@ -14,7 +14,7 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 | Project | What it is for | Website | Source |
 | :--- | :--- | :--- | :--- |
-| **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtaamz-network](https://github.com/timtaamz/timtaamz-network) |
+| **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
 | **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtaamz-devtools.vercel.app](https://timtaamz-devtools.vercel.app) | [timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools) |
 | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
 | **Timtamz Website** | The main index for my projects and experiments | [timtamz.vercel.app](https://timtamz.vercel.app) | — |
@@ -34,7 +34,7 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 >
 > If a step can be rehearsed on a testnet, rehearse it there. The lesson is the same; the cost of being wrong is not.
 
-[Open the guide](https://timtamz-network.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtaamz-network)
+[Open the guide](https://timtamz-network.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-network)
 
 ## 02　Timtamz DevTools
 
