@@ -14,27 +14,18 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 | Project | What it is for | Website | Source |
 | :--- | :--- | :--- | :--- |
-| **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
-| **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtaamz-devtools.vercel.app](https://timtaamz-devtools.vercel.app) | [timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools) |
-| **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
 | **Timtamz Website** | The main index for my projects and experiments | [timtamz.vercel.app](https://timtamz.vercel.app) | — |
+| **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtaamz-devtools.vercel.app](https://timtaamz-devtools.vercel.app) | [timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools) |
+| **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
+| **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
 
-## 01　Timtamz Network Guide
+## 01　Timtamz Website
 
-[**Timtamz Network Guide**](https://timtamz-network.vercel.app) is my learning notebook for networks and testnets. I built it because "just switch networks" is easy to say and surprisingly easy to get wrong: the wrong chain, the wrong RPC, or a testnet that looks like mainnet can turn a small experiment into a confusing afternoon.
+[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking the Network Guide, DevTools, and Mint Notes together. These are the questions I'm still working through:
 
-**What's inside the guide**
-
-- **Lessons** — short, step-by-step lessons that explain what a network is, how mainnets and testnets differ, and what to check before sending a transaction or connecting a wallet.
-- **Quizzes** — small checks after the lessons, so I can tell whether I actually understood a concept or only recognised the words.
-- **Base network data** — reference data for the Base network kept next to the lessons, so the facts I need while learning are on the same page as the explanation.
-- **Testnet practice** — a safe place to try things first, break them cheaply, and write down what happened before touching a real network.
-
-> **Margin note · Testnet first**
->
-> If a step can be rehearsed on a testnet, rehearse it there. The lesson is the same; the cost of being wrong is not.
-
-[Open the guide](https://timtamz-network.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-network)
+- **Tool discovery** — Can someone who has never heard of an ABI figure out when to use the decoder?
+- **Data quality** — When a chain is missing, can I show what the source actually provided and leave the gap visible?
+- **Small screens** — Can someone compare two mint stages on a phone without losing sight of the price?
 
 ## 02　Timtamz DevTools
 
@@ -53,7 +44,24 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 [Open DevTools](https://timtaamz-devtools.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtaamz-devtools)
 
-## 03　Timtamz Mint Notes / Freemint Screener
+## 03　Timtamz Network Guide
+
+[**Timtamz Network Guide**](https://timtamz-network.vercel.app) is my learning notebook for networks and testnets. I built it because "just switch networks" is easy to say and surprisingly easy to get wrong: the wrong chain, the wrong RPC, or a testnet that looks like mainnet can turn a small experiment into a confusing afternoon.
+
+**What's inside the guide**
+
+- **Lessons** — short, step-by-step lessons that explain what a network is, how mainnets and testnets differ, and what to check before sending a transaction or connecting a wallet.
+- **Quizzes** — small checks after the lessons, so I can tell whether I actually understood a concept or only recognised the words.
+- **Base network data** — reference data for the Base network kept next to the lessons, so the facts I need while learning are on the same page as the explanation.
+- **Testnet practice** — a safe place to try things first, break them cheaply, and write down what happened before touching a real network.
+
+> **Margin note · Testnet first**
+>
+> If a step can be rehearsed on a testnet, rehearse it there. The lesson is the same; the cost of being wrong is not.
+
+[Open the guide](https://timtamz-network.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-network)
+
+## 04　Timtamz Mint Notes / Freemint Screener
 
 [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app) — the Freemint Screener — is my research desk for NFT drops. I built it because a post saying "free mint" usually leaves out the part that matters: free for whom, at which stage, and until when?
 
@@ -68,14 +76,6 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 > If the allowlist stage costs zero and the public stage is paid, the first question is whether you qualify for the allowlist. The price alone doesn't tell you that.
 
 [Open Mint Notes](https://timtamz-mint.vercel.app)
-
-## 04　Timtamz Website
-
-[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking the Network Guide, DevTools, and Mint Notes together. These are the questions I'm still working through:
-
-- **Tool discovery** — Can someone who has never heard of an ABI figure out when to use the decoder?
-- **Data quality** — When a chain is missing, can I show what the source actually provided and leave the gap visible?
-- **Small screens** — Can someone compare two mint stages on a phone without losing sight of the price?
 
 ---
 
