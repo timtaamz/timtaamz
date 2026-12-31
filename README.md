@@ -27,8 +27,8 @@ I build, experiment, and share tools that make complicated workflows easier to e
 
 | Project | What it does | Availability |
 | :-- | :-- | :-- |
-| [TIMTAAMZ DevTools](https://github.com/timtaamz/timtaamz-devtools) | Browser-first utilities for developers and Web3 explorers | In development |
-| [TIMTAAMZ Website](https://timtamz.vercel.app/) | The home for experiments, projects and ideas | Website |
+| [Timtaamz DevTools](https://github.com/timtaamz/timtaamz-devtools) | Browser-first utilities for developers and Web3 explorers | In development |
+| [Timtaamz Website](https://timtamz.vercel.app/) | The home for experiments, projects and ideas | Website |
 | [Free Mint Screener](https://timtamz-mint.vercel.app/) | A discovery interface for free-mint research | Website |
 
 The DevTools project is developed in its own repository. Its functionality is not considered released until its pull request and checks are reviewed.
