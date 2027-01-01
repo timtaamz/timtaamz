@@ -120,11 +120,11 @@ No account, wallet connection, signing or transfer is required. Public endpoint 
 
 ## 7. Timtamz Journal
 
-[**Timtamz Journal**](https://timtamz-journal.vercel.app) is my daily notebook for trying, breaking and learning things — the personal side of this profile, written one day at a time.
+[**Timtamz Journal**](https://timtamz-journal.vercel.app) is where the projects open up as short personal field notes — six entries on the ideas, experiments and observations behind Timtamz, in their original Explore order.
 
-- **Writing the day** — a title, mood, tags, a short summary and the full note for each day.
-- **Review** — monthly counts, mood, streak and tag patterns, plus a year in review.
-- **Privacy** — entries are saved locally in the browser first, with no account and nothing sent anywhere unless I export them.
+- **Field notes** — each entry has a short introduction, three titled passages and a closing quote, with its category, status and date.
+- **Reading** — search, category filters, previous/next navigation and a darker reading mode.
+- **Privacy** — saved notes and the reading preference stay in local browser storage, with no account, wallet or backend.
 
 [Open the journal](https://timtamz-journal.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-journal)
 
