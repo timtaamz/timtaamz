@@ -8,7 +8,7 @@ I build small tools for the moments when I have too many tabs open and one quest
 
 Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is this mint free for everyone, or just the allowlist?"** or **"Which network am I actually on, and is this the testnet I meant to use?"** This notebook is where I keep the tools, the guides, the decisions behind them, and the questions I'm still working through.
 
-[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes / Freemint Screener**](https://timtamz-mint.vercel.app) · [**Timtamz Bounty Tracker**](https://timtamz-bounty-tracker.vercel.app)
+[**1. Timtamz Website**](https://timtamz.vercel.app) · [**2. Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**3. Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**4. Timtamz Mint Notes / Freemint Screener**](https://timtamz-mint.vercel.app) · [**5. Timtamz Bounty Tracker**](https://timtamz-bounty-tracker.vercel.app) · [**6. Timtamz Onchain**](https://timtamz-onchain.vercel.app)
 
 ## Notebook index
 
@@ -19,10 +19,11 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 | 3. | **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes and 17 EVM network records | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
 | 4. | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
 | 5. | **Timtamz Bounty Tracker** | Reviewing published bug bounty policies, program status and changes | [timtamz-bounty-tracker.vercel.app](https://timtamz-bounty-tracker.vercel.app) | [timtamz-bounty-tracker](https://github.com/timtaamz/timtamz-bounty-tracker) |
+| 6. | **Timtamz Onchain** | Read-only public address and transaction investigation across EVM, Solana and Bitcoin | [timtamz-onchain.vercel.app](https://timtamz-onchain.vercel.app) | [timtamz-onchain](https://github.com/timtaamz/timtamz-onchain) |
 
 ## 1. Timtamz Website
 
-[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, Mint Notes and the Bounty Tracker together. These are the questions I'm still working through:
+[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, Mint Notes, Bounty Tracker and Onchain together. These are the questions I'm still working through:
 
 - **Tool discovery** — Can someone who has never heard of an ABI figure out when to use the decoder?
 - **Data quality** — When a chain is missing, can I show what the source actually provided and leave the gap visible?
@@ -97,9 +98,28 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 
 [Open Bounty Tracker](https://timtamz-bounty-tracker.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-bounty-tracker)
 
+## 6. Timtamz Onchain
+
+[**Timtamz Onchain**](https://timtamz-onchain.vercel.app) is my read-only investigation notebook for public blockchain addresses and transactions. A successful transaction status tells me that execution was reported, not whether I should trust the contract or recipient.
+
+**What's inside the notebook**
+
+- **Investigate**: paste a public wallet or contract address, transaction hash or supported explorer link to inspect available balances, receipt evidence, event logs and fees.
+- **Network coverage**: 37 configured EVM presets (18 mainnets and 19 testnets), a bundled community registry of 2,994 chain records, plus dedicated Solana and Bitcoin views across seven native network environments. Registry entries are not all verified working RPC endpoints.
+- **Practice cases**: 148 clearly marked fictional examples for learning transfers, approvals and failed transactions.
+- **My Casebook and Field Guide**: save EVM transaction observations locally, export JSON or Markdown, and learn how to interpret status, approvals, fees and other evidence.
+
+No account, wallet connection, signing or transfer is required. Public endpoint data can be incomplete, so use the official explorer to cross-check your findings.
+
+> **Margin note · Evidence over guesses**
+>
+> A successful status is not a safety verdict. Look at the sender, destination, value and event logs before drawing conclusions.
+
+[Open Onchain](https://timtamz-onchain.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-onchain)
+
 ## Closing note
 
-> The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there. For the process behind the tools, explore the [Timtamz Journal](https://timtamz-journal.vercel.app). For read-only blockchain investigation, visit [Timtamz Onchain Detective](https://timtamz-onchain.vercel.app).
+> The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there. For the process behind the tools, explore the [Timtamz Journal](https://timtamz-journal.vercel.app).
 
 **Talk to me**
 
