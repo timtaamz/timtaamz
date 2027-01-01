@@ -8,22 +8,21 @@ I build small tools for the moments when I have too many tabs open and one quest
 
 Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is this mint free for everyone, or just the allowlist?"** or **"Which network am I actually on, and is this the testnet I meant to use?"** This notebook is where I keep the tools, the guides, the decisions behind them, and the questions I'm still working through.
 
-[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app) · [**Timtamz Journal**](https://timtamz-journal.vercel.app) · [**Timtamz Onchain Detective**](https://timtamz-onchain.vercel.app)
+[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes / Freemint Screener**](https://timtamz-mint.vercel.app) · [**Timtamz Bounty Tracker**](https://timtamz-bounty-tracker.vercel.app)
 
 ## Notebook index
 
 | # | Project | What it is for | Website | Source |
 | :--- | :--- | :--- | :--- | :--- |
 | 1. | **Timtamz Website** | The main index for my projects and experiments | [timtamz.vercel.app](https://timtamz.vercel.app) | — |
-| 2. | **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtamz-devtools.vercel.app](https://timtamz-devtools.vercel.app) | [timtamz-devtools](https://github.com/timtaamz/timtamz-devtools) |
-| 3. | **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
+| 2. | **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtaamz-devtools.vercel.app](https://timtaamz-devtools.vercel.app) | [timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools) |
+| 3. | **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes and 17 EVM network records | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
 | 4. | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
-| 5. | **Timtamz Journal** | Short project notes, experiments and observations behind the notebook | [timtamz-journal.vercel.app](https://timtamz-journal.vercel.app) | [timtamz-journal](https://github.com/timtaamz/timtamz-journal) |
-| 6. | **Timtamz Onchain Detective** | Read-only address and transaction investigation across EVM, Solana, and Bitcoin | [timtamz-onchain.vercel.app](https://timtamz-onchain.vercel.app) | [timtamz-onchain](https://github.com/timtaamz/timtamz-onchain) |
+| 5. | **Timtamz Bounty Tracker** | Reviewing published bug bounty policies, program status and changes | [timtamz-bounty-tracker.vercel.app](https://timtamz-bounty-tracker.vercel.app) | [timtamz-bounty-tracker](https://github.com/timtaamz/timtamz-bounty-tracker) |
 
 ## 1. Timtamz Website
 
-[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, Mint Notes, the Journal, and Onchain Detective together. These are the questions I'm still working through:
+[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, Mint Notes and the Bounty Tracker together. These are the questions I'm still working through:
 
 - **Tool discovery** — Can someone who has never heard of an ABI figure out when to use the decoder?
 - **Data quality** — When a chain is missing, can I show what the source actually provided and leave the gap visible?
@@ -33,7 +32,7 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 
 ## 2. Timtamz DevTools
 
-[**Timtamz DevTools**](https://timtamz-devtools.vercel.app) brings 14 utilities into one browser workbench. I want to be able to paste a value, inspect it, and get back to what I was building. The tools process input locally in the browser and work without an account.
+[**Timtamz DevTools**](https://timtaamz-devtools.vercel.app) brings 14 utilities into one browser workbench. I want to be able to paste a value, inspect it, and get back to what I was building. The tools process input locally in the browser and work without an account.
 
 | When I need to… | I reach for… |
 | :--- | :--- |
@@ -44,9 +43,9 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 
 > **Margin note · The smallest unit matters**
 >
-> Try converting `0.000000001 ETH` to wei. The answer is `1,000,000,000`. Now try entering `0.1 wei`. The converter will round down to `0` — because wei has no smaller unit. That's the kind of detail DevTools is there to make obvious, not hide.
+> Try converting `0.000000001 ETH` to wei. The answer is `1,000,000,000`. Now try entering `0.1 wei`. The converter rejects fractional wei because wei has no smaller unit. That's the kind of detail DevTools is there to make obvious, not hide.
 
-[Open DevTools](https://timtamz-devtools.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-devtools)
+[Open DevTools](https://timtaamz-devtools.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtaamz-devtools)
 
 ## 3. Timtamz Network Guide
 
@@ -56,8 +55,8 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 
 - **Lessons** — short, step-by-step lessons that explain what a network is, how mainnets and testnets differ, and what to check before sending a transaction or connecting a wallet.
 - **Quizzes** — small checks after the lessons, so I can tell whether I actually understood the concept or only recognised the words.
-- **Base network data** — reference data for the Base network kept next to the lessons, so the facts I need while learning are on the same page as the explanation.
-- **Testnet practice** — a safe place to try things first, break them cheaply, and write down what happened before touching a real network.
+- **Network reference** — 17 EVM mainnet and testnet records, including Base, with configuration details and official reference links.
+- **Practice labs** — fictional transaction, network and wallet exercises to try things first without connecting a wallet or spending funds.
 
 > **Margin note · Testnet first**
 >
@@ -81,47 +80,26 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 
 [Open Mint Notes](https://timtamz-mint.vercel.app)
 
-## 5. Timtamz Journal
+## 5. Timtamz Bounty Tracker
 
-[**Timtamz Journal**](https://timtamz-journal.vercel.app) is where I keep the short notes behind the projects and experiments in the main notebook. Rather than making another utility, the Journal gives the ideas, decisions, and questions behind the tools a place to live.
+[**Timtamz Bounty Tracker**](https://timtamz-bounty-tracker.vercel.app) is my research notebook for self-hosted bug bounty programs. It brings published policies, safe harbour, scope, KYC, rewards and program changes into one place, so I can read the details instead of relying on a list of names.
 
-**What you will find in the journal**
+**What's inside the tracker**
 
-- **Network Guide and Devtools** — learning networks without a wallet and keeping everyday development utilities together.
-- **Freemint Screener and GamaTiles Testnet** — comparing mint evidence and exploring how a testnet experience fits together.
-- **itskeiko and Building with AI** — notes on tracking bounty-program changes and turning a sketchbook idea into an interactive site.
+- **Program directory**: the 1 January 2027 snapshot contains 369 programs, with 175 active, 171 visible active, 194 paused and 81 active programs with recorded full safe harbour.
+- **Policy review**: search, filter and compare visible records, published reward tables, score explanations, recently added programs and anonymous community flags.
+- **Research workspace**: eight tools for browsing programs, reviewing contact format, catalog lookup, formatting drafts, organizing notes and preparing reports. Real account-backed storage and login are not connected.
+- **Public data**: program pages, change history, RSS, an API, llms.txt and read-only MCP tools use the approved dataset read at runtime. The interface supports Indonesian and English.
 
-Browse by Web3, Tools, or AI, search the notes, save a page in your browser, or switch to a darker reading palette.
-
-> **Margin note · Keep the process**
+> **Margin note · Read the policy first**
 >
-> A finished tool tells you what it does. The notes behind it help you revisit why it was built, what still needs to be understood, and which detail you want to improve next.
+> A listing, a published contact or a high score does not establish permission to test. Check the current official policy, scope and reporting channel independently.
 
-[Open the journal](https://timtamz-journal.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-journal)
-
-## 6. Timtamz Onchain Detective
-
-[**Timtamz Onchain Detective**](https://timtamz-onchain.vercel.app) is my read-only notebook for checking a public address or transaction before trusting it. I built it because a green "success" badge tells you a transaction landed, not what it actually did.
-
-**What's inside the notebook**
-
-- **Investigate** — paste a wallet or contract address, a transaction hash, or an explorer link across 37 ready-to-select EVM networks, with a 2,994-record chain registry behind the search.
-- **Native chains** — dedicated Solana and Bitcoin views for signatures, accounts, TXIDs, and addresses, mainnet and test networks.
-- **Practice cases** — 148 clearly marked fictional examples, so the first approval or failed call you dissect is not a real one.
-- **My Casebook** — save transaction notes locally in the browser and export them as JSON or Markdown.
-- **Field Guide** — short lessons on status, token events, approvals, gas, and verification.
-
-No wallet connection, no signing, no approvals, no transfers. Just the evidence: status, sender and receiver, value, gas and fees, and event logs.
-
-> **Margin note · Evidence over guesses**
->
-> A successful status does not establish trust. Read who sent what to whom, which contract was called, and what the logs say before deciding a transaction was safe.
-
-[Open Onchain Detective](https://timtamz-onchain.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-onchain)
+[Open Bounty Tracker](https://timtamz-bounty-tracker.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-bounty-tracker)
 
 ## Closing note
 
-> The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there. If you are curious about the process behind the tools, open the [Timtamz Journal](https://timtamz-journal.vercel.app).
+> The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there. For the process behind the tools, explore the [Timtamz Journal](https://timtamz-journal.vercel.app). For read-only blockchain investigation, visit [Timtamz Onchain Detective](https://timtamz-onchain.vercel.app).
 
 **Talk to me**
 
