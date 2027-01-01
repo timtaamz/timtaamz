@@ -6,22 +6,20 @@
 
 I build small tools for the moments when I have too many tabs open and one question left to answer.
 
-Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this mint free for everyone, or just the allowlist?"* or *"Which network am I actually on, and is this the testnet I meant to use?"* This notebook is where I keep the tools, the guides, the decisions behind them, and the questions I'm still working through.
+Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is this mint free for everyone, or just the allowlist?"** or **"Which network am I actually on, and is this the testnet I meant to use?"** This notebook is where I keep the tools, the guides, the decisions behind them, and the questions I'm still working through.
 
-[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app)
+[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app)
 
 ## Notebook index
 
 | # | Project | What it is for | Website | Source |
 | :--- | :--- | :--- | :--- | :--- |
-| 01 | **Timtamz Website** | The main index for my projects and experiments | [timtamz.vercel.app](https://timtamz.vercel.app) | — |
-| 02 | **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtaamz-devtools.vercel.app](https://timtaamz-devtools.vercel.app) | [timtaamz-devtools](https://github.com/timtaamz/timtaamz-devtools) |
-| 03 | **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
-| 04 | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
+| 1. | **Timtamz Website** | The main index for my projects and experiments | [timtamz.vercel.app](https://timtamz.vercel.app) | — |
+| 2. | **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtamz-devtools.vercel.app](https://timtamz-devtools.vercel.app) | [timtamz-devtools](https://github.com/timtaamz/timtamz-devtools) |
+| 3. | **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
+| 4. | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
 
----
-
-## 01　Timtamz Website
+## 1. Timtamz Website
 
 [**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, and Mint Notes together. These are the questions I'm still working through:
 
@@ -31,11 +29,9 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 [Open the website](https://timtamz.vercel.app)
 
----
+## 2. Timtamz DevTools
 
-## 02　Timtamz DevTools
-
-[**Timtamz DevTools**](https://timtaamz-devtools.vercel.app) brings 14 utilities into one browser workbench. I want to be able to paste a value, inspect it, and get back to what I was building. The tools process input locally in the browser and work without an account.
+[**Timtamz DevTools**](https://timtamz-devtools.vercel.app) brings 14 utilities into one browser workbench. I want to be able to paste a value, inspect it, and get back to what I was building. The tools process input locally in the browser and work without an account.
 
 | When I need to… | I reach for… |
 | :--- | :--- |
@@ -46,13 +42,11 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 > **Margin note · The smallest unit matters**
 >
-> Try converting `0.000000001 ETH` to wei. The answer is `1,000,000,000`. Now try entering `0.1 wei`. The converter will round down to 0 — because wei has no smaller unit. That's the kind of detail DevTools is there to make obvious, not hide.
+> Try converting `0.000000001 ETH` to wei. The answer is `1,000,000,000`. Now try entering `0.1 wei`. The converter will round down to `0` — because wei has no smaller unit. That's the kind of detail DevTools is there to make obvious, not hide.
 
-[Open DevTools](https://timtaamz-devtools.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtaamz-devtools)
+[Open DevTools](https://timtamz-devtools.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-devtools)
 
----
-
-## 03　Timtamz Network Guide
+## 3. Timtamz Network Guide
 
 [**Timtamz Network Guide**](https://timtamz-network.vercel.app) is my learning notebook for networks and testnets. I built it because "just switch networks" is easy to say and surprisingly easy to get wrong: the wrong chain, the wrong RPC, or a testnet that looks like mainnet can turn a small experiment into a confusing afternoon.
 
@@ -69,9 +63,7 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 [Open the guide](https://timtamz-network.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-network)
 
----
-
-## 04　Timtamz Mint Notes / Freemint Screener
+## 4. Timtamz Mint Notes / Freemint Screener
 
 [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app) — the Freemint Screener — is my research desk for NFT drops. I built it because a post saying "free mint" usually leaves out the part that matters: free for whom, at which stage, and until when?
 
@@ -87,14 +79,12 @@ Sometimes it's *"Did I just lose a decimal place?"* Other times it's *"Is this m
 
 [Open Mint Notes](https://timtamz-mint.vercel.app)
 
----
-
 ## Closing note
 
 > The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there.
 
 **Talk to me**
 
-[Open on X](https://x.com/timtaamz) · [Open my notes](https://timtamz.vercel.app)
+[Open on X](https://x.com/timtamz) · [Open my notes](https://timtamz.vercel.app)
 
 <sub>Timtamz · Trying things. Breaking things. Learning things.</sub>
