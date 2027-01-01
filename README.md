@@ -1,5 +1,5 @@
-<p align="center">
-  <img src="./assets/notebook.svg" alt="Timtamz">
+<p>
+  <img width="100%" src="./assets/notebook.svg" alt="Timtamz">
 </p>
 
 # Timtamz Notebook
@@ -8,7 +8,7 @@ I build small tools for the moments when I have too many tabs open and one quest
 
 Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is this mint free for everyone, or just the allowlist?"** or **"Which network am I actually on, and is this the testnet I meant to use?"** This notebook is where I keep the tools, the guides, the decisions behind them, and the questions I'm still working through.
 
-[**1. Timtamz Website**](https://timtamz.vercel.app) · [**2. Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**3. Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**4. Timtamz Mint Notes / Freemint Screener**](https://timtamz-mint.vercel.app) · [**5. Timtamz Bounty Tracker**](https://timtamz-bounty-tracker.vercel.app) · [**6. Timtamz Onchain**](https://timtamz-onchain.vercel.app)
+[**1. Timtamz Website**](https://timtamz.vercel.app) · [**2. Timtamz DevTools**](https://timtaamz-devtools.vercel.app) · [**3. Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**4. Timtamz Mint Notes / Freemint Screener**](https://timtamz-mint.vercel.app) · [**5. Timtamz Bounty Tracker**](https://timtamz-bounty-tracker.vercel.app) · [**6. Timtamz Onchain**](https://timtamz-onchain.vercel.app) · [**7. Timtamz Journal**](https://timtamz-journal.vercel.app)
 
 ## Notebook index
 
@@ -20,10 +20,11 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 | 4. | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
 | 5. | **Timtamz Bounty Tracker** | Reviewing published bug bounty policies, program status and changes | [timtamz-bounty-tracker.vercel.app](https://timtamz-bounty-tracker.vercel.app) | [timtamz-bounty-tracker](https://github.com/timtaamz/timtamz-bounty-tracker) |
 | 6. | **Timtamz Onchain** | Read-only public address and transaction investigation across EVM, Solana and Bitcoin | [timtamz-onchain.vercel.app](https://timtamz-onchain.vercel.app) | [timtamz-onchain](https://github.com/timtaamz/timtamz-onchain) |
+| 7. | **Timtamz Journal** | Daily notes on trying, breaking and learning things | [timtamz-journal.vercel.app](https://timtamz-journal.vercel.app) | [timtamz-journal](https://github.com/timtaamz/timtamz-journal) |
 
 ## 1. Timtamz Website
 
-[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, Mint Notes, Bounty Tracker and Onchain together. These are the questions I'm still working through:
+[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, Mint Notes, Bounty Tracker, Onchain and Journal together. These are the questions I'm still working through:
 
 - **Tool discovery** — Can someone who has never heard of an ABI figure out when to use the decoder?
 - **Data quality** — When a chain is missing, can I show what the source actually provided and leave the gap visible?
@@ -117,12 +118,22 @@ No account, wallet connection, signing or transfer is required. Public endpoint 
 
 [Open Onchain](https://timtamz-onchain.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-onchain)
 
-## Closing note
+## 7. Timtamz Journal
+
+[**Timtamz Journal**](https://timtamz-journal.vercel.app) is my daily notebook for trying, breaking and learning things — the personal side of this profile, written one day at a time.
+
+- **Writing the day** — a title, mood, tags, a short summary and the full note for each day.
+- **Review** — monthly counts, mood, streak and tag patterns, plus a year in review.
+- **Privacy** — entries are saved locally in the browser first, with no account and nothing sent anywhere unless I export them.
+
+[Open the journal](https://timtamz-journal.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-journal)
+
+## 8. Closing note
 
 > The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there. For the process behind the tools, explore the [Timtamz Journal](https://timtamz-journal.vercel.app).
 
 **Talk to me**
 
-[Open on X](https://x.com/timtamz) · [Open my notes](https://timtamz.vercel.app)
+[Open on X](https://x.com/Timtamzz_) · [Open my notes](https://timtamz.vercel.app)
 
 <sub>Timtamz · Trying things. Breaking things. Learning things.</sub>
