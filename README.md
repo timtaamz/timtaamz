@@ -8,7 +8,7 @@ I build small tools for the moments when I have too many tabs open and one quest
 
 Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is this mint free for everyone, or just the allowlist?"** or **"Which network am I actually on, and is this the testnet I meant to use?"** This notebook is where I keep the tools, the guides, the decisions behind them, and the questions I'm still working through.
 
-[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app)
+[**Timtamz Website**](https://timtamz.vercel.app) · [**Timtamz DevTools**](https://timtamz-devtools.vercel.app) · [**Timtamz Network Guide**](https://timtamz-network.vercel.app) · [**Timtamz Mint Notes**](https://timtamz-mint.vercel.app) · [**Timtamz Journal**](https://timtamz-journal.vercel.app)
 
 ## Notebook index
 
@@ -18,10 +18,11 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 | 2. | **Timtamz DevTools** | 14 small developer utilities in one browser workbench | [timtamz-devtools.vercel.app](https://timtamz-devtools.vercel.app) | [timtamz-devtools](https://github.com/timtaamz/timtamz-devtools) |
 | 3. | **Timtamz Network Guide** | Learning networks and testnets through lessons, quizzes, and Base network data | [timtamz-network.vercel.app](https://timtamz-network.vercel.app) | [timtamz-network](https://github.com/timtaamz/timtamz-network) |
 | 4. | **Timtamz Mint Notes / Freemint Screener** | Screening free NFT mints before trusting a listing | [timtamz-mint.vercel.app](https://timtamz-mint.vercel.app) | — |
+| 5. | **Timtamz Journal** | Short project notes, experiments and observations behind the notebook | [timtamz-journal.vercel.app](https://timtamz-journal.vercel.app) | [timtamz-journal](https://github.com/timtaamz/timtamz-journal) |
 
 ## 1. Timtamz Website
 
-[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, and Mint Notes together. These are the questions I'm still working through:
+[**Timtamz Website**](https://timtamz.vercel.app) is the main index for my projects and experiments — the front page of this notebook, linking DevTools, the Network Guide, Mint Notes, and the Journal together. These are the questions I'm still working through:
 
 - **Tool discovery** — Can someone who has never heard of an ABI figure out when to use the decoder?
 - **Data quality** — When a chain is missing, can I show what the source actually provided and leave the gap visible?
@@ -79,9 +80,27 @@ Sometimes it's **"Did I just lose a decimal place?"** Other times it's **"Is thi
 
 [Open Mint Notes](https://timtamz-mint.vercel.app)
 
+## 5. Timtamz Journal
+
+[**Timtamz Journal**](https://timtamz-journal.vercel.app) is where I keep the short notes behind the projects and experiments in the main notebook. Rather than making another utility, the Journal gives the ideas, decisions, and questions behind the tools a place to live.
+
+**What you will find in the journal**
+
+- **Network Guide and Devtools** — learning networks without a wallet and keeping everyday development utilities together.
+- **Freemint Screener and GamaTiles Testnet** — comparing mint evidence and exploring how a testnet experience fits together.
+- **itskeiko and Building with AI** — notes on tracking bounty-program changes and turning a sketchbook idea into an interactive site.
+
+Browse by Web3, Tools, or AI, search the notes, save a page in your browser, or switch to a darker reading palette.
+
+> **Margin note · Keep the process**
+>
+> A finished tool tells you what it does. The notes behind it help you revisit why it was built, what still needs to be understood, and which detail you want to improve next.
+
+[Open the journal](https://timtamz-journal.vercel.app) · [Explore the repository](https://github.com/timtaamz/timtamz-journal)
+
 ## Closing note
 
-> The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there.
+> The notebook stays open. If a tool looks useful, start from the [Timtamz Website](https://timtamz.vercel.app) and follow the index from there. If you are curious about the process behind the tools, open the [Timtamz Journal](https://timtamz-journal.vercel.app).
 
 **Talk to me**
 
