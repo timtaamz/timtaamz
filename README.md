@@ -1,6 +1,7 @@
-<p>
-  <img width="100%" src="./assets/notebook.svg" alt="Timtamz">
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/timtamz-hero.png">
+  <img src="./assets/timtamz-hero.webp" width="100%" alt="Timtamz — Trying things. Breaking things. Learning things. Web3, Tools, Notes, Experiments and more.">
+</picture>
 
 # Timtamz Notebook
 
